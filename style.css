@@ -1,0 +1,234 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.background {
+  min-height: 100vh;
+  background-color: rgb(54, 54, 103);
+  padding-bottom: 50px;
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.MyPortfolio {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: rgb(0, 157, 255);
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  flex-wrap: wrap;
+}
+
+.hero {
+  max-width: 500px;
+}
+
+.head {
+  color: white;
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.text {
+  color: white;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.img img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 4px solid rgb(0, 157, 255);
+  object-fit: cover;
+}
+
+/* About */
+.about {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.about-head {
+  color: white;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.pg {
+  color: white;
+  width: 70%;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+/* Skills */
+.skill {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.hello {
+  color: white;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.list li {
+  background-color: rgb(86, 81, 81);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.list li:hover {
+  background-color: rgb(0, 157, 255);
+}
+
+/* Projects */
+.images {
+  margin-top: 60px;
+}
+
+.pppp {
+  color: white;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.allimage {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  text-align: center;
+}
+
+.card img {
+  width: 220px;
+  height: 130px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.card p {
+  color: white;
+  margin-top: 10px;
+  font-size: 18px;
+  border-radius: 10px;
+  background-color: rgb(63, 63, 63);
+  padding: 8px;
+}
+
+/* Contact */
+.lables p {
+  color: white;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 30px;
+}
+
+.forms {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.forms input,
+.forms textarea {
+  width: 300px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.forms textarea {
+  height: 120px;
+  resize: none;
+}
+
+.forms input[type="submit"] {
+  background-color: rgb(0, 157, 255);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.forms input[type="submit"]:hover {
+  background-color: rgb(0, 120, 200);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .pg {
+    width: 90%;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.theend p {
+  text-align: center;
+  color: white;
+}
